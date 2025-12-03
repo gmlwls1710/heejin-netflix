@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>HEEJIN FLIX - 영화 스트리밍</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Noto+Sans+KR:wght@300;400;500;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="nav-left">
+            <h1 class="logo">HEEJINFLIX</h1>
+            <ul class="nav-links">
+                <li><a href="#" class="active">홈</a></li>
+                <li><a href="#">시리즈</a></li>
+                <li><a href="#">영화</a></li>
+                <li><a href="#">NEW! 요즘 대세 콘텐츠</a></li>
+                <li><a href="#">내가 찜한 리스트</a></li>
+            </ul>
+        </div>
+        <div class="nav-right">
+            <button class="search-btn">
+                <svg viewBox="0 0 24 24" width="24" height="24">
+                    <path fill="currentColor" d="M15.5 14h-.79l-.28-.27a6.5 6.5 0 0 0 1.48-5.34c-.47-2.78-2.79-5-5.59-5.34a6.505 6.505 0 0 0-7.27 7.27c.34 2.8 2.56 5.12 5.34 5.59a6.5 6.5 0 0 0 5.34-1.48l.27.28v.79l4.25 4.25c.41.41 1.08.41 1.49 0 .41-.41.41-1.08 0-1.49L15.5 14zm-6 0C7.01 14 5 11.99 5 9.5S7.01 5 9.5 5 14 7.01 14 9.5 11.99 14 9.5 14z"/>
+                </svg>
+            </button>
+            <div class="profile">
+                <img src="https://occ-0-8407-988.1.nflxso.net/dnm/api/v6/K6hjPJd6cR6FpVELC5Pd6ovHRSk/AAAABdpkabKqQAxyWzo6QW_ZnPz1IZLqlmNfK-t4L1VIeV1DY00JhLo_LMVFp936keDxj-V5UELAVJrU--iUUY2MaDxQSSO-0qw.png?r=e6e" alt="Profile">
+            </div>
+        </div>
+    </nav>
+
+    <main>
+        <section class="hero">
+            <div class="hero-content">
+                <h2 class="hero-title">지금 상영중인 영화</h2>
+                <p class="hero-description">최신 인기 영화를 만나보세요. 매일 업데이트되는 새로운 콘텐츠!</p>
+            </div>
+            <div class="hero-gradient"></div>
+        </section>
+
+        <section class="movies-section">
+            <h2 class="section-title">
+                <span class="title-icon">🔥</span>
+                현재 상영작
+            </h2>
+            <div class="movies-grid" id="movies-grid">
+                <!-- 영화 카드들이 여기에 동적으로 추가됩니다 -->
+            </div>
+        </section>
+
+        <section class="movies-section">
+            <h2 class="section-title">
+                <span class="title-icon">⭐</span>
+                인기 영화
+            </h2>
+            <div class="movies-grid" id="popular-grid">
+                <!-- 인기 영화 카드들이 여기에 동적으로 추가됩니다 -->
+            </div>
+        </section>
+    </main>
+
+    <div class="modal" id="movie-modal">
+        <div class="modal-content">
+            <button class="modal-close" id="modal-close">&times;</button>
+            <div class="modal-backdrop" id="modal-backdrop"></div>
+            <div class="modal-info">
+                <h2 class="modal-title" id="modal-title"></h2>
+                <div class="modal-meta">
+                    <span class="modal-rating" id="modal-rating"></span>
+                    <span class="modal-date" id="modal-date"></span>
+                </div>
+                <p class="modal-overview" id="modal-overview"></p>
+            </div>
+        </div>
+    </div>
+
+    <footer class="footer">
+        <p>&copy; 2024 HEEJINFLIX. TMDB API를 사용합니다.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
+
